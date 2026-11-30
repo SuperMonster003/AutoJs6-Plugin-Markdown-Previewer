@@ -210,6 +210,12 @@ Les capacités achevées et les projets à venir sont tenus sous forme de liste 
 
 ******
 
+#### v1.2.9
+
+###### 2026/12/01
+
+* `Correctif` Lorsque l'apparence du plugin diffère de celle du système (par exemple un système clair et le plugin qui suit un AutoJs6 sombre), l'écran de démarrage d'un démarrage à froid s'affichait d'abord dans le mode du système, puis basculait vers l'apparence du plugin. Le plugin indique désormais son apparence au système, si bien que sur Android 12 et versions ultérieures, à partir du deuxième lancement après l'installation, l'écran de démarrage l'utilise d'emblée (sur Android 11 et versions antérieures, l'écran de démarrage suit toujours le système)
+
 #### v1.2.8
 
 ###### 2026/11/20
@@ -224,12 +230,6 @@ Les capacités achevées et les projets à venir sont tenus sous forme de liste 
 ###### 2026/11/18
 
 * `Amélioration` Icône du plugin redessinée en un motif monochrome sur fond transparent, bien lisible avec les thèmes clair et sombre
-
-#### v1.2.6
-
-###### 2026/11/08
-
-* `Amélioration` Dans l'interface en anglais, l'action du menu de fichier s'appelle désormais "Preview Markdown" au lieu de reprendre le nom du menu de premier niveau "Markdown Previewer"
 
 ##### Historique complet
 

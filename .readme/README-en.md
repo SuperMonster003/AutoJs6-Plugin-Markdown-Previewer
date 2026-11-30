@@ -210,6 +210,12 @@ Completed capabilities and upcoming plans are maintained as a checkable list in 
 
 ******
 
+#### v1.2.9
+
+###### 2026/12/01
+
+* `Fix` When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), the splash screen of a cold start was drawn in the system's night mode and then jumped to the plugin's. The plugin now tells the system its appearance, so on Android 12 and later, from the second start after installation, the splash screen uses it right away (on Android 11 and earlier the splash screen still follows the system)
+
 #### v1.2.8
 
 ###### 2026/11/20
@@ -224,12 +230,6 @@ Completed capabilities and upcoming plans are maintained as a checkable list in 
 ###### 2026/11/18
 
 * `Improvement` Redesigned the plugin icon as a single-color glyph on a transparent background that stays clear in both light and dark themes
-
-#### v1.2.6
-
-###### 2026/11/08
-
-* `Improvement` In the English interface, the file menu action is now named "Preview Markdown" instead of repeating the top-level menu name "Markdown Previewer"
 
 ##### Full history
 
