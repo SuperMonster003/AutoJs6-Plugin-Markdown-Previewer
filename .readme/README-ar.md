@@ -276,7 +276,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- وثائق AutoJs6: https://docs.autojs6.com
+- وثائق AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - مواصفة CommonMark: https://commonmark.org
 - ملحق HTML Previewer (معاينة ملفات HTML): https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer
 

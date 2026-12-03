@@ -276,7 +276,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 文档: https://docs.autojs6.com
+- AutoJs6 文档: https://supermonster003.github.io/AutoJs6-Documentation
 - CommonMark 规范: https://commonmark.org
 - HTML Previewer 插件 (预览 HTML 文件): https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer
 

@@ -276,7 +276,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 ドキュメント: https://docs.autojs6.com
+- AutoJs6 ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation
 - CommonMark 仕様: https://commonmark.org
 - HTML Previewer プラグイン (HTML ファイルのプレビュー): https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer
 

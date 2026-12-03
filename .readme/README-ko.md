@@ -276,7 +276,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 문서: https://docs.autojs6.com
+- AutoJs6 문서: https://supermonster003.github.io/AutoJs6-Documentation
 - CommonMark 명세: https://commonmark.org
 - HTML Previewer 플러그인 (HTML 파일 미리보기): https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer
 
