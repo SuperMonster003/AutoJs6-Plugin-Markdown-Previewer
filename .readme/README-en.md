@@ -212,7 +212,7 @@ Completed capabilities are recorded as a checkable list in ROADMAP.md.
 
 #### v1.2.9
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `Fix` When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), the splash screen of a cold start was drawn in the system's night mode and then jumped to the plugin's. The plugin now tells the system its appearance, so on Android 12 and later, from the second start after installation, the splash screen uses it right away (on Android 11 and earlier the splash screen still follows the system)
 
