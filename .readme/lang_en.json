@@ -77,7 +77,7 @@
   "p_plugin_interface": "The host discovers and invokes the plugin with the following identities",
   "p_plugin_scope": "Explorer Action v2 supports both the primary previewer button and the overflow menu for a single file, using temporary read grants for the document and its parent directory. AutoJs6 build 5269 or later is required.",
   "h3_roadmap": "Roadmap",
-  "p_roadmap_status": "Completed capabilities and upcoming plans are maintained as a checkable list in ROADMAP.md. Unchecked items express intent and do not describe current abilities.",
+  "p_roadmap_status": "Completed capabilities are recorded as a checkable list in ROADMAP.md.",
   "text_open_roadmap": "Open the checkable ROADMAP.md",
   "h3_release_history": "Release History",
   "h5_for_more_release_history": "Full history",

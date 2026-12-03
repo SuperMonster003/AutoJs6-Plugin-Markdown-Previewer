@@ -200,7 +200,7 @@ required host build: 5269
 
 ******
 
-تدار القدرات المكتملة والخطط القادمة كقائمة قابلة للتحديد في ROADMAP.md. تعبر العناصر غير المحددة عن نية ولا تصف القدرات الحالية.
+القدرات المكتملة مدونة كقائمة قابلة للتحديد في ROADMAP.md.
 
 - [فتح ROADMAP.md القابل للتحديد](https://github.com/SuperMonster003/AutoJs6-Plugin-Markdown-Previewer/blob/master/ROADMAP.md)
 

@@ -77,7 +77,7 @@
   "p_plugin_interface": "宿主透過以下標識發現並呼叫外掛",
   "p_plugin_scope": "Explorer Action v2 同時支援單一檔案的主預覽按鈕和溢位選單, 透過暫時唯讀授權存取文件及其父目錄. 需要 AutoJs6 組建 5269 或更新版本.",
   "h3_roadmap": "開發路線圖",
-  "p_roadmap_status": "已完成能力與後續計畫以可勾選清單維護在 ROADMAP.md 中. 未勾選條目表示規劃意向, 不代表目前版本能力.",
+  "p_roadmap_status": "已完成的能力以可勾選清單記錄在 ROADMAP.md 中.",
   "text_open_roadmap": "檢視可勾選的 ROADMAP.md",
   "h3_release_history": "版本記錄",
   "h5_for_more_release_history": "完整記錄",

@@ -77,7 +77,7 @@
   "p_plugin_interface": "ホストは次の識別情報でプラグインを検出して呼び出します",
   "p_plugin_scope": "Explorer Action v2 は単一ファイルのメインプレビューボタンとメニューに対応し, 文書と親ディレクトリへの一時的な読み取り権限を使用します. AutoJs6 ビルド 5269 以降が必要です.",
   "h3_roadmap": "ロードマップ",
-  "p_roadmap_status": "完成済みの機能と今後の計画はチェック可能なリストとして ROADMAP.md で管理しています. 未チェックの項目は意向を示すもので, 現在の機能を表しません.",
+  "p_roadmap_status": "完成済みの機能はチェック可能なリストとして ROADMAP.md に記録しています.",
   "text_open_roadmap": "チェック可能な ROADMAP.md を開く",
   "h3_release_history": "リリース履歴",
   "h5_for_more_release_history": "完全な履歴",

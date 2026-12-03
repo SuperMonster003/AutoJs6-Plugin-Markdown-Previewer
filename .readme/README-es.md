@@ -200,7 +200,7 @@ Explorer Action v2 admite el botón principal y el menú contextual para un arch
 
 ******
 
-Las capacidades completadas y los planes futuros se mantienen como una lista verificable en ROADMAP.md. Los elementos sin marcar expresan una intención y no describen capacidades actuales.
+Las capacidades completadas se registran como una lista verificable en ROADMAP.md.
 
 - [Abrir el ROADMAP.md verificable](https://github.com/SuperMonster003/AutoJs6-Plugin-Markdown-Previewer/blob/master/ROADMAP.md)
 

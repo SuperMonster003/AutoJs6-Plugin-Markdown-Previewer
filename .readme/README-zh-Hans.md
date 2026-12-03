@@ -200,7 +200,7 @@ Explorer Action v2 同时支持单文件的主预览按钮和溢出菜单, 通�
 
 ******
 
-已完成能力与后续计划以可勾选清单维护在 ROADMAP.md 中. 未勾选条目表示规划意向, 不代表当前版本能力.
+已完成的能力以可勾选清单记录在 ROADMAP.md 中.
 
 - [查看可勾选的 ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Markdown-Previewer/blob/master/ROADMAP.md)
 

@@ -200,7 +200,7 @@ Explorer Action v2 supports both the primary previewer button and the overflow m
 
 ******
 
-Completed capabilities and upcoming plans are maintained as a checkable list in ROADMAP.md. Unchecked items express intent and do not describe current abilities.
+Completed capabilities are recorded as a checkable list in ROADMAP.md.
 
 - [Open the checkable ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Markdown-Previewer/blob/master/ROADMAP.md)
 

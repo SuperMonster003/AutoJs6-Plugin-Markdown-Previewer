@@ -200,7 +200,7 @@ Explorer Action v2는 단일 파일의 기본 미리보기 버튼과 메뉴를 �
 
 ******
 
-완료된 기능과 향후 계획은 체크 가능한 목록으로 ROADMAP.md에서 관리합니다. 체크되지 않은 항목은 의향을 나타내며 현재 기능을 설명하지 않습니다.
+완료된 기능은 체크 가능한 목록으로 ROADMAP.md에 기록되어 있습니다.
 
 - [체크 가능한 ROADMAP.md 열기](https://github.com/SuperMonster003/AutoJs6-Plugin-Markdown-Previewer/blob/master/ROADMAP.md)
 
